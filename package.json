@@ -1,0 +1,22 @@
+{
+  "name": "appointment-calendar-app",
+  "version": "1.0.0",
+  "description": "A web application for managing appointments with a calendar interface.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "ts-node server/src/index.ts",
+    "client": "npm start --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^6.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "ts-node": "^10.0.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
